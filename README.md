@@ -24,11 +24,11 @@
 
 ## Potential earnings
 
-**Share an hour, get an hour.** Every hour a job runs on your Mac earns an hour of the same compute for your own jobs. Or take 70% of the price as credits:
+**Share an hour, get an hour.** Every hour a job runs on your Mac earns an hour of the same compute for your own jobs. Or take 85% of the price as credits:
 
-<p align="center"><img src="assets/earnings-per-100-hours.png" alt="Potential earnings per 100 hours of running jobs: £3.28 ($4.20) sharing 2 cores and 4 GB, £6.57 ($8.40) sharing 4 cores and 8 GB, £13.14 ($16.80) sharing 8 cores and 16 GB" width="100%"></p>
+<p align="center"><img src="assets/earnings-85-percent.png" alt="Potential earnings per 100 hours of running jobs: £3.51 ($4.49) sharing 2 cores and 4 GB, £7.02 ($8.98) sharing 4 cores and 8 GB, £14.04 ($17.95) sharing 8 cores and 16 GB" width="100%"></p>
 
-For each hour a job runs, your share is $0.0175 per CPU core plus $0.00175 per GB of memory. The chart assumes jobs use everything you share.
+For each hour a job runs, your share is $0.0187 per CPU core plus $0.00187 per GB of memory. The chart assumes jobs use everything you share.
 
 > [!NOTE]
 > **Payouts aren't open yet.** For now you earn credits, which can't be cashed out. The chart counts 1 credit as $1, and $1 as £0.78 (22 December 2026). You only earn while a job is running, and that depends on demand. Electricity isn't included. These are estimates, not a promise.
