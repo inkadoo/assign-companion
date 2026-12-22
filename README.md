@@ -24,12 +24,12 @@
 
 ## Potential earnings
 
-<p align="center"><img src="assets/earnings.png" alt="Credits per 100 hours of running jobs: 0.96 sharing 2 cores and 4 GB, 1.92 sharing 4 cores and 8 GB, 3.84 sharing 8 cores and 16 GB" width="100%"></p>
+<p align="center"><img src="assets/earnings.png" alt="Potential earnings per 100 hours of running jobs: £0.75 ($0.96) sharing 2 cores and 4 GB, £1.50 ($1.92) sharing 4 cores and 8 GB, £3.00 ($3.84) sharing 8 cores and 16 GB" width="100%"></p>
 
-You earn 0.004 credits per CPU core and 0.0004 credits per GB of memory for each hour a job uses them. The chart assumes jobs use everything you share.
+For each hour a job runs, your share is $0.004 per CPU core plus $0.0004 per GB of memory. The chart assumes jobs use everything you share.
 
 > [!NOTE]
-> Credits can't be cashed out yet. You only earn while a job is running, and how often that happens depends on demand. These are estimates, not a promise.
+> **Payouts aren't open yet.** For now you earn credits, which can't be cashed out. The chart counts 1 credit as $1, and $1 as £0.78 (22 December 2026). You only earn while a job is running, and that depends on demand. Electricity isn't included. These are estimates, not a promise.
 
 ## What a job can reach
 
