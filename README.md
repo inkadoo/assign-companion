@@ -22,6 +22,15 @@
 2. **Click Open Anyway.** Apple hasn't notarized the app yet, so macOS blocks it the first time. Allow it in **System Settings > Privacy & Security**.
 3. **Link your Mac.** Log in at [assigncompute.com](https://assigncompute.com) and click **Link this computer**.
 
+## Potential earnings
+
+<p align="center"><img src="assets/earnings.png" alt="Credits per 100 hours of running jobs: 0.96 sharing 2 cores and 4 GB, 1.92 sharing 4 cores and 8 GB, 3.84 sharing 8 cores and 16 GB" width="100%"></p>
+
+You earn 0.004 credits per CPU core and 0.0004 credits per GB of memory for each hour a job uses them. The chart assumes jobs use everything you share.
+
+> [!NOTE]
+> Credits can't be cashed out yet. You only earn while a job is running, and how often that happens depends on demand. These are estimates, not a promise.
+
 ## What a job can reach
 
 Jobs run inside a Linux virtual machine, separate from macOS.
