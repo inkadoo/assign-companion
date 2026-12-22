@@ -22,16 +22,22 @@
 2. **Click Open Anyway.** Apple hasn't notarized the app yet, so macOS blocks it the first time. Allow it in **System Settings > Privacy & Security**.
 3. **Link your Mac.** Log in at [assigncompute.com](https://assigncompute.com) and click **Link this computer**.
 
-## Potential earnings
+## What you earn
 
-**Share an hour, get an hour.** Every hour a job runs on your Mac earns an hour of the same compute for your own jobs. Or take 85% of the price as credits:
+<p align="center"><img src="assets/hour-swap.png" alt="Your Mac runs a job for an hour, and your own job runs for an hour in return" width="100%"></p>
 
-<p align="center"><img src="assets/earnings-85-percent.png" alt="Potential earnings per 100 hours of running jobs: £3.51 ($4.49) sharing 2 cores and 4 GB, £7.02 ($8.98) sharing 4 cores and 8 GB, £14.04 ($17.95) sharing 8 cores and 16 GB" width="100%"></p>
+Every hour a job runs on your Mac earns you an hour for your own jobs, with the same cores and memory.
 
-For each hour a job runs, your share is $0.0187 per CPU core plus $0.00187 per GB of memory. The chart assumes jobs use everything you share.
+**Not running jobs yourself?** Keep 85% of what the customer pays, as credits:
+
+| You share | Per 100 hours of running jobs |
+|:--|:--|
+| 2 cores, 4 GB | **£3.51** ($4.49) |
+| 4 cores, 8 GB | **£7.02** ($8.98) |
+| 8 cores, 16 GB | **£14.04** ($17.95) |
 
 > [!NOTE]
-> **Payouts aren't open yet.** For now you earn credits, which can't be cashed out. The chart counts 1 credit as $1, and $1 as £0.78 (22 December 2026). You only earn while a job is running, and that depends on demand. Electricity isn't included. These are estimates, not a promise.
+> **Payouts aren't open yet,** so credits can't be cashed out. The table counts 1 credit as $1, and $1 as £0.78 (22 December 2026). It assumes jobs use everything you share. You only earn while a job is running, and that depends on demand. Electricity isn't included. These are estimates, not a promise.
 
 ## What a job can reach
 
